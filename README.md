@@ -28,4 +28,4 @@ https://21t.cc/payment-gateway/apis/apikey
 
 ## Support
 
-Visit [https://21t.cc/support](https://21t.cc/support) or [https://21t.cc](https://21t.cc) for documentation and support.
+Visit [https://support.21t.cc](https://support.21t.cc) or [https://21t.cc](https://21t.cc) for documentation and support.
